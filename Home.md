@@ -8,6 +8,6 @@ Welcome to the linux-usbtmc wiki!
 * TODO: assign POLLPRI to SRQ, and assign POLLIN|POLLRDNORM to normal read data!! Can we exchange the event flags and break existing applications? Yes, Dave would be ok with the new Definition.
 * How shall we deal with subsequent asynchronous calls (usbtmc_generic_write/read)?
 * Which timeout error should be used ETIME or ETIMEDOUT? 
-* * Much more drivers are using ETIMEDOUT
+  * Much more drivers are using ETIMEDOUT
 
 # TODO Liste
