@@ -9,5 +9,6 @@ Welcome to the linux-usbtmc wiki!
 * How shall we deal with subsequent asynchronous calls (usbtmc_generic_write/read)?
 * Which timeout error should be used ETIME or ETIMEDOUT? 
   * Much more drivers are using ETIMEDOUT
+  * Which timeout values are allowed 0..MAX_SCHEDULE_TIMEOUT (-1)
 
 # TODO Liste
