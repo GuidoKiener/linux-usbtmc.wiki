@@ -12,3 +12,4 @@ Welcome to the linux-usbtmc wiki!
   * Which timeout values are allowed 0..MAX_SCHEDULE_TIMEOUT (-1)
 
 # TODO Liste
+* Note that newer kernel uses now EPOLLOUT, EPOLLIN, EPOLLPRI etc.
