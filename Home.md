@@ -13,3 +13,4 @@ Welcome to the linux-usbtmc wiki!
 
 # TODO Liste
 * Note that newer kernel uses now EPOLLOUT, EPOLLIN, EPOLLPRI etc.
+* testing pm-suspend
