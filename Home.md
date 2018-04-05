@@ -10,6 +10,7 @@ Welcome to the linux-usbtmc wiki!
 * Which timeout error should be used ETIME or ETIMEDOUT? 
   * Much more drivers are using ETIMEDOUT
   * Which timeout values are allowed 0..MAX_SCHEDULE_TIMEOUT (-1)
+* Do we need an IOCTL to programmatically read the version of the driver? Or do we just use a modinfo approach?
 
 # TODO Liste
 * Note that newer kernel uses now EPOLLOUT, EPOLLIN, EPOLLPRI etc.
