@@ -6,7 +6,7 @@ Welcome to the linux-usbtmc wiki!
 * Detection of ZLP (Zero length packages) possible? Yes, an URB can return with a received size of 0 or just less than requested.
 * suspend/resume: How do we deal with current IO traffic?
 * TODO: assign POLLPRI to SRQ, and assign POLLIN|POLLRDNORM to normal read data!! Can we exchange the event flags and break existing applications? Yes, Dave would be ok with the new Definition.
-* How shall we deal with subsequent asynchronous calls (usbtmc_generic_write/read)?
+* How shall we deal with subsequent asynchronous calls (usbtmc_generic_write/read)? Solved in usbtmc_generic_read.
 * Which timeout error should be used ETIME or ETIMEDOUT? 
   * Much more drivers are using ETIMEDOUT
   * Which timeout values are allowed 0..MAX_SCHEDULE_TIMEOUT (-1)
