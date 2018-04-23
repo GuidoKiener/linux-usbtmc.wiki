@@ -12,10 +12,15 @@ Welcome to the linux-usbtmc wiki!
   * Which timeout values are allowed 0..MAX_SCHEDULE_TIMEOUT (-1)
   * **Current minimum timeout of 500 ms is not recommended. Could be e.g. 10 ms.**
 * Do we need an IOCTL to programmatically read the version of the driver? Or do we just use a modinfo approach?
+  * gk: We can use an ioctl e.g. USBTMC_IOCTL_VERSION that just returns a (__u32)1. The value is incremented when the API changes (e.g. a new flag or a new ioctl).
 
 # TODO Liste
 * Note that newer kernel uses now EPOLLOUT, EPOLLIN, EPOLLPRI etc.
 * testing pm-suspend
+* Useful timeout
+* io_buffersize should be multiple of wPacketSize (or 1024).
+* default 0f io_buffersize?
+* Implement USBTMC_IOCTL_VERSION
 
 ***
 # FAQ
