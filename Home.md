@@ -16,11 +16,11 @@ Welcome to the linux-usbtmc wiki!
 
 # TODO Liste
 * Note that newer kernel uses now EPOLLOUT, EPOLLIN, EPOLLPRI etc.
-* testing pm-suspend
+* testing pm-suspend. **Done**
 * Useful timeout
 * io_buffersize should be multiple of wPacketSize (or 1024).
 * default 0f io_buffersize?
-* Implement USBTMC_IOCTL_VERSION
+* Implement USBTMC_IOCTL_VERSION. **Done**
 
 ***
 # FAQ
